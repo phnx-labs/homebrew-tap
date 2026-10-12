@@ -2,28 +2,28 @@
 class Rush < Formula
   desc "Agent execution engine for Rush agents"
   homepage "https://getrush.ai"
-  version "0.2.54"
+  version "0.2.55"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://cdn.getrush.ai/releases/rush-cli/0.2.54/rush-darwin-arm64"
-      sha256 "9980babf463d0bb2e90a75daaf4d99b09520d7abbb8b1eafedafbfef61ca8128"
+      url "https://cdn.getrush.ai/releases/rush-cli/0.2.55/rush-darwin-arm64"
+      sha256 "cbeb06ada381ce7be579f7d734ebf31583b5fab1225843fb89ae708b0a67c06d"
     end
     on_intel do
-      url "https://cdn.getrush.ai/releases/rush-cli/0.2.54/rush-darwin-x64"
-      sha256 "fed3208bd9081dc557aaf20b2833c388e2c09a4f304421ca7327c2aae377aaa7"
+      url "https://cdn.getrush.ai/releases/rush-cli/0.2.55/rush-darwin-x64"
+      sha256 "06740cb3c81796a1671043a30c7930a4bab38e68d60c9646fc6edc84deccca17"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://cdn.getrush.ai/releases/rush-cli/0.2.54/rush-linux-arm64"
-      sha256 "983c004abbead19a6bfc41e7c35867f100c02c450b85df16c47fbabdc6650a3b"
+      url "https://cdn.getrush.ai/releases/rush-cli/0.2.55/rush-linux-arm64"
+      sha256 "563a507039766d432565990e98bc7d9ba5a3e8037f03e2a8b6f94fb5cec093ca"
     end
     on_intel do
-      url "https://cdn.getrush.ai/releases/rush-cli/0.2.54/rush-linux-x64"
-      sha256 "ff6777625aaee4ceed8e69f44a6ec86a5ac060b68c15e20831c90063c08b02b7"
+      url "https://cdn.getrush.ai/releases/rush-cli/0.2.55/rush-linux-x64"
+      sha256 "395adfccc61ff9e59906dc20a658507197e9208f8083d8e64db8f19700f84775"
     end
   end
 
